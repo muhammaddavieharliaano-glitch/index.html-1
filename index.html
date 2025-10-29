@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Robotik Sederhana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cyborg-blue': '#00BFFF', // Warna biru cerah/futuristik
+                        'tech-gray': '#1A202C',  // Abu-abu gelap (hampir hitam)
+                    },
+                    backgroundImage: {
+                        // Pola grid untuk kesan futuristik/robotik
+                        'tech-grid': 'linear-gradient(to right, #2D3748 1px, transparent 1px), linear-gradient(to bottom, #2D3748 1px, transparent 1px)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Mengaplikasikan latar belakang grid */
+        .tech-bg {
+            background-color: #0d121c; /* Background utama sangat gelap */
+            background-size: 50px 50px; /* Ukuran kotak grid */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill-opacity='.1' fill='%236366f1'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            /* Tampilan latar belakang yang sudah di-custom dengan SVG grid */
+        }
+    </style>
+</head>
+<body class="tech-bg min-h-screen flex items-center justify-center p-4">
+
+    <div class="max-w-md w-full bg-tech-gray border border-cyborg-blue shadow-2xl rounded-xl overflow-hidden transform hover:shadow-[0_0_40px_rgba(0,191,255,0.7)] transition duration-500">
+        
+        <div class="p-6 text-center border-b border-cyborg-blue/50">
+            
+            <div class="w-32 h-32 mx-auto rounded-full border-4 border-cyborg-blue shadow-lg overflow-hidden mb-4 ring-4 ring-cyborg-blue/50 ring-offset-tech-gray ring-offset-2">
+                <img src="download (1).jpg" 
+                     alt="Foto Profil" 
+                     class="w-full h-full object-cover opacity-90 hover:opacity-100 transition duration-300">
+            </div>
+
+            <h1 class="text-3xl font-extrabold text-cyborg-blue tracking-wider">BOCAH METIK (MUHAMMAD DAVIE HARLIANO)</h1>
+            <p class="text-lg text-gray-300 font-mono mt-1">Spesialisasi: [PPLG,TIDUR]</p>
+        </div>
+
+        <div class="p-6 space-y-4 text-gray-200">
+            
+            <div>
+                <h2 class="text-xl font-bold text-cyborg-blue mb-2 border-b border-cyborg-blue/30 pb-1">Status Operasi:</h2>
+                <p class="text-sm leading-relaxed text-gray-300">
+                    Sistem sepenuhnya fungsional. Misi utama: Mengolah data dan menyelesaikan masalah kompleks menggunakan *logic* dan *framework* terprogram. Siap menerima masukan data baru.
+                </p>
+            </div>
+
+            <div class="space-y-2 pt-2">
+                <h2 class="text-xl font-bold text-cyborg-blue mb-2 border-b border-cyborg-blue/30 pb-1">Log Komunikasi:</h2>
+                
+                <div class="flex justify-between items-center text-sm">
+                    <span class="font-mono text-cyborg-blue">::EMAIL::</span>
+                    <a href="mailto:data.anda@system.com" class="text-gray-400 hover:text-cyborg-blue transition duration-300">muhammaddavieharliaano@gmail.com</a>
+                </div>
+                
+                <div class="flex justify-between items-center text-sm">
+                    <span class="font-mono text-cyborg-blue">::LOKASI::</span>
+                    <span class="text-gray-400">PONDOK BETUNG,WADASSARI</span>
+                </div>
+            </div>
+
+            <div class="pt-4">
+                <h2 class="text-xl font-bold text-cyborg-blue mb-3 border-b border-cyborg-blue/30 pb-1">Modul Terinstal:</h2>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-cyborg-blue/20 text-cyborg-blue text-xs font-mono px-3 py-1 rounded-full border border-cyborg-blue">HTML/CSS</span>
+                    <span class="bg-cyborg-blue/20 text-cyborg-blue text-xs font-mono px-3 py-1 rounded-full border border-cyborg-blue">TailwindCSS</span>
+                    <span class="bg-cyborg-blue/20 text-cyborg-blue text-xs font-mono px-3 py-1 rounded-full border border-cyborg-blue">Python Logic</span>
+                    <span class="bg-cyborg-blue/20 text-cyborg-blue text-xs font-mono px-3 py-1 rounded-full border border-cyborg-blue">Data Processing</span>
+                </div>
+            </div>
+
+        </div>
+        
+    </div>
+
+</body>
+</html>
